@@ -3,7 +3,7 @@
 </p>
 
 <h1 align="center">轻简 · QingJian</h1>
-<p align="center">在电脑上整理群聊、核对通知内容，再逐群确认发送。</p>
+<p align="center">QQ群发助手-在电脑上整理群聊、核对通知内容，再逐群确认发送。</p>
 <p align="center"><strong>Windows x64</strong> · C# / WPF · .NET Framework 4.8 · 简体中文</p>
 
 轻简通过 Windows 界面自动化操作已登录的电脑版 QQ，适用于群管理员和活动组织者向同意接收通知的群同步安排。程序不要求提供 QQ 密码，不附加广告或推广链接。
