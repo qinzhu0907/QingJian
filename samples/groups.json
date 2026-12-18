@@ -1,0 +1,44 @@
+[
+  {
+    "group_id": "98000000",
+    "name": "模拟同名群",
+    "section": "模拟分组一",
+    "hidden": false
+  },
+  {
+    "group_id": "98000001",
+    "name": "模拟群 002",
+    "section": "模拟分组二",
+    "hidden": false
+  },
+  {
+    "group_id": "98000002",
+    "name": "模拟群 003",
+    "section": "模拟分组一",
+    "hidden": true
+  },
+  {
+    "group_id": "98000003",
+    "name": "模拟同名群",
+    "section": "模拟分组二",
+    "hidden": false
+  },
+  {
+    "group_id": "98000004",
+    "name": "模拟群 005",
+    "section": "模拟分组一",
+    "hidden": false
+  },
+  {
+    "group_id": "98000005",
+    "name": "模拟群 006",
+    "section": "模拟分组二",
+    "hidden": false
+  },
+  {
+    "group_id": "98000006",
+    "name": "模拟群 007",
+    "section": "模拟分组一",
+    "hidden": true
+  }
+]

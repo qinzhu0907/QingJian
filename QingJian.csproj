@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition="'$(Configuration)'==''">Release</Configuration>
+    <Platform Condition="'$(Platform)'==''">x64</Platform>
+    <ProjectGuid>{58C9A204-0285-4628-A7CC-7A50C923DB42}</ProjectGuid>
+    <RootNamespace>QingJian</RootNamespace>
+    <AssemblyName>QingJian</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <PlatformTarget>x64</PlatformTarget>
+    <OutputType>WinExe</OutputType>
+    <StartupObject>QingJian.App</StartupObject>
+    <ApplicationManifest>App.manifest</ApplicationManifest>
+    <ApplicationIcon>App.ico</ApplicationIcon>
+    <OutputPath>bin\$(Configuration)\</OutputPath>
+    <Optimize Condition="'$(Configuration)'=='Release'">true</Optimize>
+    <DebugSymbols Condition="'$(Configuration)'=='Debug'">true</DebugSymbols>
+    <DebugType Condition="'$(Configuration)'=='Debug'">full</DebugType>
+    <CodePage>65001</CodePage>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System"/>
+    <Reference Include="System.Core"/>
+    <Reference Include="System.Drawing"/>
+    <Reference Include="System.Xaml"/>
+    <Reference Include="System.Xml"/>
+    <Reference Include="System.Windows.Forms"/>
+    <Reference Include="System.Web.Extensions"/>
+    <Reference Include="UIAutomationClient"/>
+    <Reference Include="UIAutomationTypes"/>
+    <Reference Include="WindowsBase"/>
+    <Reference Include="PresentationCore"/>
+    <Reference Include="PresentationFramework"/>
+    <Compile Include="Version.cs"/>
+    <Compile Include="QQ.cs"/>
+    <Compile Include="Scanner.cs"/>
+    <Compile Include="Catalog.cs"/>
+    <Compile Include="Batch.cs"/>
+    <Compile Include="App.cs"/>
+    <Compile Include="Desktop.cs"/>
+    <Compile Include="Hotkeys.cs"/>
+    <EmbeddedResource Include="Main.xaml"><LogicalName>Main.xaml</LogicalName></EmbeddedResource>
+    <EmbeddedResource Include="assets\icon.png"><LogicalName>Brand.png</LogicalName></EmbeddedResource>
+    <None Include="App.manifest"/>
+    <None Include="App.ico"/>
+    <None Include="SelfTest.cs"/>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets"/>
+</Project>
